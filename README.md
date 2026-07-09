@@ -132,7 +132,7 @@ git clone https://github.com/Joran-Lin/zflow-skills.git && cd zflow-skills
 
 Run `/start` inside your agent — or just type *"make me a video about X"* and let it do the rest. It auto-checks and installs all dependencies (Node, FFmpeg, Chromium, the hyperframes CLI, CJK fonts).
 
-Then drive the pipeline. The slash commands below run in **Claude Code** (smoothest experience); on Cursor / Windsurf / Copilot, just follow [`AGENT.md`](./AGENT.md) or run the scripts in `skills/*/scripts/` directly.
+Then drive the pipeline. The slash commands below run in **Claude Code** (smoothest experience); on Cursor / Codex / Copilot, just follow [`AGENT.md`](./AGENT.md) or run the scripts in `skills/*/scripts/` directly.
 
 ```
 /video-brief    # "make a video about X"   → brief.json
@@ -142,6 +142,18 @@ Then drive the pipeline. The slash commands below run in **Claude Code** (smooth
 /hyperframes    # design                   → index.html + design.md
 /render         # → final.mp4 🎉
 ```
+
+## Run in ZCode
+
+Prefer the in-app experience? Install zflow-skills as a local plugin marketplace inside ZCode:
+
+1. **Clone** this repo to your machine:
+   ```bash
+   git clone https://github.com/Joran-Lin/zflow-skills.git
+   ```
+2. In ZCode, open **Plugin Management → Discover → + → Add plugin marketplace → Select directory**, then pick the folder you just cloned. The marketplace then appears in the Discover page — find the skill there and click install.
+
+Once the marketplace loads, `/start` and the rest of the pipeline commands become available inside ZCode.
 
 ## Installation
 

@@ -1,0 +1,10 @@
+{
+  "name": "zflow-skills",
+  "plugins": [
+    {
+      "name": "zflow-skills",
+      "source": ".",
+      "version": "1.0.0"
+    }
+  ]
+}

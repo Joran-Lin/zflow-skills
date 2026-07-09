@@ -1,0 +1,9 @@
+{
+  "name": "zflow-skills",
+  "version": "1.0.0",
+  "description": "AI 视频生成流水线:一句话 → 成品视频(brief → content-plan → material+tts → hyperframes → render)",
+  "author": { "name": "Min Li, Zhuoran Lin" },
+  "license": "Apache-2.0",
+  "skills": "skills",
+  "commands": ".claude/commands"
+}
